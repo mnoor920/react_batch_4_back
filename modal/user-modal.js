@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 const userSchema = new mongoose.Schema(
     {
-        user: {
+        email: {
             type: String,
             required: true,
             unique: true
@@ -14,6 +14,9 @@ const userSchema = new mongoose.Schema(
         password: {
             type: String,
             required: true
+        },
+        user_photo: {
+            type: String,
         }
     }
 )
